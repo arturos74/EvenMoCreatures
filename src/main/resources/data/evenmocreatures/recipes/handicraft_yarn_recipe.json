@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "evenmocreatures:yata_fur"
+    },
+    {
+      "item": "evenmocreatures:bear_wool"
+    },
+    {
+      "item": "evenmocreatures:goat_wool"
+    }
+
+  ],
+  "result": {
+    "item": "evenmocreatures:handicraft_yarn",
+    "count": 3
+  }
+}

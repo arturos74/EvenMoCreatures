@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "evenmocreatures:block/thunderstruck_log",
+    "side": "evenmocreatures:block/thunderstruck_log"
+  }
+}

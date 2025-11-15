@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "evenmocreatures:block/thunderstruck_wood_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "evenmocreatures:block/thunderstruck_wood"
+    },
+    "axis=z": {
+      "model": "evenmocreatures:block/thunderstruck_wood_horizontal",
+      "x": 90
+    }
+  }
+}

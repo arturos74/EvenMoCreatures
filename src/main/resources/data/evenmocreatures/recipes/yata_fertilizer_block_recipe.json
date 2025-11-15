@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "evenmocreatures:yata_fertilizer"
+    }
+  },
+  "result": {
+    "item": "evenmocreatures:yata_fertilizer_block"
+  }
+}

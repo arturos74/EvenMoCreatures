@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "evenmocreatures:clover"
+    },
+    {
+      "item": "minecraft:pumpkin"
+    },
+    {
+      "item": "minecraft:wheat"
+    }
+
+  ],
+  "result": {
+    "item": "evenmocreatures:combined_feed",
+    "count": 2
+  }
+}

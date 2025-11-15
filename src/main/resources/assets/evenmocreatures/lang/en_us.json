@@ -1,0 +1,24 @@
+{
+  "item.evenmocreatures.yata_fur": "Yata Fur",
+  "item.evenmocreatures.handicraft_yarn": "Handicraft Yarn",
+  "item.evenmocreatures.bear_fur": "Bear Fur",
+  "item.evenmocreatures.goat_wool": "Goat Wool",
+  "item.evenmocreatures.yata_fertilizer": "Yata Fertilizer",
+  "item.evenmocreatures.clover_seeds": "Clover Seeds",
+  "item.evenmocreatures.clover": "Clover",
+  "item.evenmocreatures.combined_feed": "Combined Feed",
+  "item.evenmocreatures.yata_meat": "Yata Meat",
+  "item.evenmocreatures.cooked_yata_meat": "Cooked Yata Meat",
+  "item.evenmocreatures.raw_archeum_ore": "Raw Archeum Ore",
+  "item.evenmocreatures.archeum_ingot": "Archeum Ingot",
+
+  "item.evenmocreatures.thunderstrucker": "Thunderstrucker",
+
+  "block.evenmocreatures.archeum_ore_block": "Archeum Ore",
+  "block.evenmocreatures.yata_fertilizer_block": "Yata Fertilizer Block",
+  "block.evenmocreatures.thunderstruck_log": "Thunderstruck Log",
+  "block.evenmocreatures.thunderstruck_wood": "Thunderstruck Wood",
+  "block.evenmocreatures.thunderstruck_planks": "Thunderstruck Planks",
+
+  "creativetab.even_mo_creatures_tab": "Even Mo' Creatures"
+}
