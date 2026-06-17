@@ -37,6 +37,7 @@ public class ModCreativeModTabs {
                         output.accept(ModBlocks.THUNDERSTRUCK_LOG.get());
                         output.accept(ModBlocks.THUNDERSTRUCK_WOOD.get());
                         output.accept(ModBlocks.THUNDERSTRUCK_PLANKS.get());
+                        output.accept(ModItems.THUNDERSTRUCKER.get());
 
                     })
                     .build());
